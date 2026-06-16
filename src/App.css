@@ -1,0 +1,142 @@
+/* ===== Estilos Promedio ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #616161;
+}
+
+.app-container {
+  font-family: 'Arial', sans-serif;
+  max-width: 480px;
+  margin: 30px auto;
+  text-align: center;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(252, 0, 0, 0.1);
+  background-color: #5142b4;
+  color: #222;
+}
+
+/* HEADER */
+.prom-header {
+  background-color: #fa8c8c;
+  padding: 28px 24px 20px;
+  border-bottom: 1px solid #ba5858;
+}
+
+.prom-titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #740000;
+  letter-spacing: 1px;
+}
+
+/* INPUT */
+.input-container {
+  background-color: #fafafa;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.input-label {
+  font-size: 15px;
+  font-weight: bold;
+  margin-right: 10px;
+  color: #333;
+}
+
+.input-field {
+  padding: 7px 10px;
+  font-size: 16px;
+  width: 110px;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  text-align: center;
+  background-color: #fff;
+  color: #222;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #888;
+}
+
+/* RESULTADO */
+.resultado-card {
+  padding: 32px 24px;
+}
+
+.resultado-card.neutro {
+  background-color: #fff;
+  color: #aaa;
+}
+
+.resultado-card.aprobado {
+  background-color: #f0fdf4;
+}
+
+.resultado-card.reprobado {
+  background-color: #fff5f5;
+}
+
+.resultado-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.resultado-nota {
+  font-size: 64px;
+  font-weight: 900;
+  color: #222;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.resultado-msg {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.resultado-card.aprobado .resultado-msg {
+  color: #16a34a;
+}
+
+.resultado-card.reprobado .resultado-msg {
+  color: #dc2626;
+}
+
+.resultado-estado {
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.resultado-card.aprobado .resultado-estado {
+  color: #22c55e;
+}
+
+.resultado-card.reprobado .resultado-estado {
+  color: #ef4444;
+}
+
+/* FOOTER */
+.prom-footer {
+  background-color: #fafafa;
+  padding: 12px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.prom-footer p {
+  font-size: 0.75rem;
+  color: #aaa;
+}
